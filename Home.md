@@ -1,3 +1,33 @@
 # 2019 Tutorials
 
- 1. [[Java Setup]]
+## Java Track
+ * [[Java Setup]]
+ * First steps in jshell. 'main'.
+ * Control structures.
+ * Data types.
+ * Classes
+ * RoboRIO, Driver Station
+ * Servos
+ * Sensors
+ * Joystick, buttons
+ * GIT
+ * Motors
+ * Gyro
+ * Encoders
+ * PID
+ * Command framework
+ * Pneumatics
+ * Basic autonomous moves
+ * Pathfinder?
+ * Camera
+ * Vision processing
+
+## Solidworks track:
+ * [[Solidworks Setup]]
+ * Sketch vs. Part vs. Assembly
+ * Simplified LEGO blocks
+ * Camera holder
+ * Battery holder
+ * Cylinder end cap
+ * Parts for robot base w/ 4 or 6 wheels
+

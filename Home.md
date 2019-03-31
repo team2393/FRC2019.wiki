@@ -18,6 +18,8 @@
  * Command framework
  * Pneumatics
  * Basic autonomous moves
+ * Arduino Intro
+ * RGB LEDs
  * Pathfinder?
  * Camera
  * Vision processing

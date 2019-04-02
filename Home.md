@@ -2,7 +2,8 @@
 
 ## Java Track
  * [[Java Setup]]
- * First steps in jshell. 'main'.
+ * [[First steps in jshell]]
+ * 'main'.
  * Control structures.
  * Data types.
  * Classes

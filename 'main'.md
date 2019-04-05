@@ -23,8 +23,9 @@ public class NameOfTheClass
 }
 ```
 
+Class names usually start Uppercase, and may use CamelCaseNotation.
 Most classes are `public`, meaning other code can see them.
-In special cases, you create `private` or `protected` classes, we'll get to that later.
+In special cases, you create `private` classes, we'll get to that later.
 
 ## Methods
 Inside a class, you can define methods like this:
@@ -35,7 +36,9 @@ Inside a class, you can define methods like this:
     }
 ```
 
-This method returns nothing (`void`), and takes no arguments, the '()' parenthesis are empty.
+This method returns nothing ,`void`.
+Method names usually start lowercase(), and may_use_underscores() or switchToCamelCase() for longer names.  
+Methods end in parenthesis for their arguments. Empty parenthesis '()' declare that a this method takes no arguments.
 When you invoke it via `doSomething()`, it will print some text.
 
 This method takes one argument, you would invoke it with a String like `hello("Fred")`
@@ -55,6 +58,7 @@ This method takes two numeric arguments, and returns a number:
     }
 ```
 
+A _method _that takes arguments and returns a value is sometimes also called a _function_.
 You could use that as follows:
 ```
    int result = doMath(47, 123);

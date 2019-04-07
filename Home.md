@@ -21,6 +21,7 @@
  * Basic autonomous moves
  * Arduino Intro
  * RGB LEDs
+ * Line follower
  * Pathfinder?
  * Camera
  * Vision processing

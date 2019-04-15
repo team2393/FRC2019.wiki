@@ -4,9 +4,9 @@
  * [[Java Setup]]
  * [[First steps in jshell]]
  * [['main']]
+ * [[Classes]]
  * [[Control structures]]
  * Data types.
- * Classes
  * RoboRIO, Driver Station
  * Servos
  * Sensors

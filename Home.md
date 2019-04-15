@@ -6,6 +6,8 @@
  * [['main']]
  * [[Classes]]
  * [[Control structures]]
+ * [[Arduino Intro]]
+ * [[RGB LEDs]]
  * Data types.
  * RoboRIO, Driver Station
  * Servos
@@ -19,8 +21,6 @@
  * Command framework
  * Pneumatics
  * Basic autonomous moves
- * Arduino Intro
- * RGB LEDs
  * Line follower
  * Pathfinder?
  * Camera

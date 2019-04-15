@@ -38,6 +38,6 @@ void loop()
 ```
 
 While C/C++ and Java are different programming languages,
-the syntax of [[Control structures]] is very similar,
+the syntax of [[Control structures]] is practically identical,
 so we'll use an Arduino connected to [[RGB LEDs]] to
 play with `for (...)` loops.

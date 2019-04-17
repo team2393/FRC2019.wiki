@@ -33,5 +33,5 @@
  * Camera holder
  * Battery holder
  * Cylinder end cap
- * Parts for robot base w/ 4 or 6 wheels
-
+ * Deepspace 2019 robot
+ * Grabcad

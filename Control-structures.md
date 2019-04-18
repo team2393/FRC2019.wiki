@@ -7,7 +7,7 @@ name_of_method();
 method_that_takes_arguments(42, "Some Text");
 ```
 
-Invoke method in an object:
+Invoke method in another object:
 ```
 some_object.name_of_method();
 ```
@@ -15,6 +15,28 @@ some_object.name_of_method();
 Invoke a class method (`static` on that class):
 ```
 NameOfClass.name_of_method();
+```
+
+The code within a method usually runs instruction by instruction until
+reaching the end of the method.
+You can return early from the method via the `return` instruction:
+```
+void some_method()
+{
+    int i=2;
+    if (i>1)
+        return;
+    i = 10;
+}
+```
+
+When a method is not of type `void` but has a value,
+it uses that same return instruction to return the value:
+```
+double average(double a, double b)
+{
+    double result = (a + b)/2.0;
+    return result;
 ```
 
 ### 'If'
@@ -105,5 +127,25 @@ while (i<100)
 {
     System.out.println(i);
     ++i;
+}
+```
+
+### `break`, `continue`
+
+Within the `{ ... }` block of a while or for loop,
+you can use `break` to exit the loop early,
+or `continue` to jump to the next loop iteration.
+
+This will only print multiples of 3,
+and stop when reaching 30:
+```
+// Print numbers 0 to 99
+for (int i=0; i<100; ++i)
+{
+    if ( (i%3) != 0)
+        continue;
+    System.out.println(i);
+    if (i >= 30)
+        break;
 }
 ```

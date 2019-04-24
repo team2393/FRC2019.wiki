@@ -28,7 +28,7 @@
 
 ## Solidworks track:
  * [[Solidworks Setup]]
- * Sketch vs. Part vs. Assembly
+ * Sketch, Feature, Part, Assembly
  * Simplified LEGO blocks
  * Camera holder
  * Battery holder

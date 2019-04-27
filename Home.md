@@ -8,7 +8,7 @@
  * [[Control structures]]
  * [[Arduino Intro]]
  * [[RGB LEDs]]
- * Data types.
+ * [[Data types]]
  * RoboRIO, Driver Station
  * Servos
  * Sensors

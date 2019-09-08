@@ -9,7 +9,7 @@
  * [['main']]
  * [[Classes]]
  * [[Control structures]]
- * [[Arduino Intro]]
+ * [[Arduino Intro]] .. [[more on Arduino|https://github.com/team2393/Arduino]]
  * [[RGB LEDs]]
  * [[Data types]]
  * Primitive types vs. classes vs. Arrays

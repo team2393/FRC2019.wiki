@@ -41,3 +41,5 @@ While C/C++ and Java are different programming languages,
 the syntax of [[Control structures]] is practically identical,
 so we'll use an Arduino connected to [[RGB LEDs]] to
 play with `for (...)` loops.
+
+For more Arduino examples, see https://github.com/team2393/Arduino

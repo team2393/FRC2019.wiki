@@ -10,7 +10,7 @@ STEM Night - November 3rd
 
 # 2020
 
-Rise 2020 - January, 1st week
+2020 Kickoff - January 4, 10:00, see https://www.firstinspires.org/node/15496
 
 Competitions - March/tbd
 

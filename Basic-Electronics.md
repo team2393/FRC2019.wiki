@@ -88,3 +88,16 @@ Like an LED, a transistor is very effective, almost no resistance.
 If we directly connected the base to 5 V, a very high current would flow into the base, the transistor would pop, smoke, and we would be very sad. So similar to an LED, a transistor needs a resistor at the base.
 For the LED strip example, exact values don't matter. Something like R=1000 Ohm = 1kOhm would work.
 
+## More
+
+If you paid attention, you should wonder why we didn't need a resistor on the LED strip input.
+If the LEDs are directly connected to 12V, wouldn't they need a resistor of around `12V/0.020A=600Ohm`
+to limit the current through the LEDs?
+Yes, if plain LEDs were directly connected to 12V, with our without a transistor to switch them on/off,
+they would only light up once and then die. But LED strips and in fact many of the larger LEDs that you
+buy these days have resistors built-in, they are meant to be connected to 12V. To be sure, check the specifications
+of your LEDs. 
+
+There is a lot more to electronics, but this should help you understand most of what we need for robotics.
+
+

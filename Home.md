@@ -11,6 +11,7 @@
  * [[Control structures]]
  * [[Arduino Intro]] .. [[more on Arduino|https://github.com/team2393/Arduino]]
  * [[RGB LEDs]]
+ * [[Basic Electronics]]
  * [[Data types]]
  * Primitive types vs. classes vs. Arrays
  * RoboRIO, Driver Station

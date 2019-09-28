@@ -75,6 +75,8 @@ or from a digital output of the RoboRIO, we need to add some simple electronics.
 The LED strip is connected to 12 Volts. If we connected the ground side of the LED strip directly to ground,
 it would light up. Instead, we insert a Transistor as shown in the diagram below.
 
+[[images/LEDStrip.png]]
+
 The current for the LED string goes from the 12 V power source through the LEDs in the LED strip, then into the 'Collector' C of the transistor, comes out of the 'Emitter' E of the transistor and into ground.
 The 'Base' B of the transistor now allows us to turn the current through the transistor on or off.
 If the base is at 0 V (i.e. Arduino digital output off), no current flows through the transistor.
@@ -86,4 +88,3 @@ Like an LED, a transistor is very effective, almost no resistance.
 If we directly connected the base to 5 V, a very high current would flow into the base, the transistor would pop, smoke, and we would be very sad. So similar to an LED, a transistor needs a resistor at the base.
 For the LED strip example, exact values don't matter. Something like R=1000 Ohm = 1kOhm would work.
 
-[[images/LEDStrip.png]]

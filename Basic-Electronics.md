@@ -1,6 +1,9 @@
 # Basic Electronics
 
-This is a basic overview of the essentials that you should know when dealing with robot electrics.
+This is a basic overview of the essentials that you should know when dealing with robot electrics:
+Briefest intro to Voltage, Current, Resistance,
+how to use that knowledge to use an LED,
+and how to control devices like LED strips that need more power from an Arduino or RoboRIO.
 
 ## Voltage, Current, Resistance
 
@@ -61,8 +64,9 @@ In fact a single LED is about the only thing you can directly power with an Ardu
 If you tried to connect a whole LED strip, the Arduino would not have enough power to provide the required current.
 The LED strip would remain dark.
 
-To control an LED strip (or another device that needs more power) from an Arduino, we need to
-add some simple electronics.
+To control an LED strip (or another device that needs more power) from an Arduino
+or from a digital output of the RoboRIO, we need to add some simple electronics.
+
 The LED strip is connected to 12 Volts. If we connected the ground side of the LED strip directly to ground,
 it would light up. Instead, we insert a Transistor as shown in the diagram below.
 

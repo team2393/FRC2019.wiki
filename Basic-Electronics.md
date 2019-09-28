@@ -19,8 +19,13 @@ Common values are around 10 Ampere for the main robot motors, 1 Amp for a smalle
 **Resistance** is comparable to a restriction in a water pipe. Measured in Ohm, it determines how many Ampere will flow for a given Voltage.
 Ohm's law tells us how to compute the relationships:
 ```
+# Voltage needed to get some desired current for a given resistence
 Voltage = Current * Resistance  
+
+# Current that will result when you have some voltage and resistance
 Current = Voltage / Resistance 
+
+# Resistance you need, given a voltage, to get desired current
 Resistance = Voltage / Current
 ```
 

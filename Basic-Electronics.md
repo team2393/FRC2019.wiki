@@ -39,8 +39,8 @@ If a metal wrench happened to fall onto the battery such that is shortens the ba
 ## LEDs
 
 LEDs are (usually small) lights which need about 20mA.
-They are polarized. The usually somewhat longer leg of an LED connects to the positive voltage,
-the shorted one to ground.
+They are polarized, with usually one somewhat longer leg that connects to the positive voltage,
+and a shorter one for ground.
 
 LEDs are very efficient, and as a result they have almost no resistance.
 So if you simply connected an LED to 5 Volts, the result would be a current of

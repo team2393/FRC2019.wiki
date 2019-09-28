@@ -2,7 +2,7 @@
 
 This is a basic overview of the essentials that you should know when dealing with robot electrics:
 Briefest intro to Voltage, Current, Resistance,
-how to use that knowledge to use an LED,
+how to use that knowledge to connect an LED,
 and how to control devices like LED strips that need more power from an Arduino or RoboRIO.
 
 ## Voltage, Current, Resistance
@@ -13,11 +13,12 @@ All the motors, the RoboRio, solenoids, etc. are connected to 12V.
 The other voltage is 5V. The digital outputs of an Arduino, the PMW signals from the RoboRio,
 many of the "control" signals are 5V.
 
-**Current** is comparable to water flow. Measured in Ampere, it tells us how many electrons per second flow through a wire per second.
+**Current** is comparable to water flow. Measured in Ampere, it tells us how many electrons per second flow through a wire.
 Common values are around 10 Ampere for the main robot motors, 1 Amp for a smaller lift motor, 0.020 A = 20mA for an LED, 5mA for some control signal.
 
-**Resistance** is comparable to a restriction in a water pipe. Measured in Ohm, it determines how many Ampere will flow for a given Voltage.
-Ohm's law tells us how to compute the relationships:
+**Resistance** is comparable to a restriction in a water pipe. Measured in Ohm &#8486;, it determines how many Ampere will flow for a given Voltage. Values can range from a few Ohm &#8486; to kilo k&#8486; or Megaohm M&#8486;.
+
+Ohm's law tells us how they relate:
 ```
 # Voltage needed to get some desired current for a given resistence
 Voltage = Current * Resistance  
@@ -51,7 +52,7 @@ Such a high current would cause the LED to briefly light up, then it pops and is
 
 So we usually add a resistor. The exact value is not too critical, it should be about
 ```
-5V/0.020A = 250Ohm
+5V/0.020A = 250 Ohm
 ```
 
 [[images/LED.png]]
@@ -66,7 +67,7 @@ So it's OK to directly connect an LED to a digital output of an Arduino, no addi
 
 As mentioned, it's OK to directly connect an LED to an Arduino output.
 In fact a single LED is about the only thing you can directly power with an Arduino output.
-If you tried to connect a whole LED strip, the Arduino would not have enough power to provide the required current.
+If you tried to connect a whole LED strip, i.e. a strip that contains many LEDs, the Arduino would not have enough power to provide the required current.
 The LED strip would remain dark.
 
 To control an LED strip (or another device that needs more power) from an Arduino
@@ -86,12 +87,12 @@ In fact the transistor is a "current control" device. It takes the current flowi
 amplifies that by a factor of about 100, and then allows that current to flow through collector and emitter.
 Like an LED, a transistor is very effective, almost no resistance.
 If we directly connected the base to 5 V, a very high current would flow into the base, the transistor would pop, smoke, and we would be very sad. So similar to an LED, a transistor needs a resistor at the base.
-For the LED strip example, exact values don't matter. Something like R=1000 Ohm = 1kOhm would work.
+For the LED strip example, exact values don't matter. Something like R=1000 Ohm = 1k&#8486; would work.
 
 ## More
 
 If you paid attention, you should wonder why we didn't need a resistor on the LED strip input.
-If the LEDs are directly connected to 12V, wouldn't they need a resistor of around `12V/0.020A=600Ohm`
+If the LEDs are directly connected to 12V, wouldn't they need a resistor of around 12V/0.020A=600 Ohm
 to limit the current through the LEDs?
 Yes, if plain LEDs were directly connected to 12V, with our without a transistor to switch them on/off,
 they would only light up once and then die. But LED strips and in fact many of the larger LEDs that you

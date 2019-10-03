@@ -4,9 +4,26 @@ Software Meetups - Most Fridays after school
 
 Roborodeo - September 14+15
 
+October 18 -- [[Arduino Super Fun Introduction|Arduino Intro]] .. [[more on Arduino|https://github.com/team2393/Arduino]]
+
+October 25 -- Camera
+
+November 1
+
+November 8
+
+Novmber 15
+
+November 22
+
+December 6
+
+December 13
+
 Operation Backyard - ???
 
 STEM Night - November 3rd 
+
 
 # 2020
 

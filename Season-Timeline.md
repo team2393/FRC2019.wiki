@@ -12,7 +12,7 @@ November 1
 
 November 8
 
-Novmber 15
+November 15
 
 November 22
 

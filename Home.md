@@ -4,6 +4,8 @@
 
 
 ## Java Track
+ * [[Quick video on basic FRC Coding|https://www.youtube.com/watch?v=ihO-mw_4Qpo&feature=youtu.be]]
+
  * [[Java Setup]]
  * [[First steps in jshell]]
  * [['main']]

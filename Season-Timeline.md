@@ -10,19 +10,19 @@ October 25 --  [[Arduino Super Fun Introduction|Arduino Intro]] .. [[more on Ard
 
 November 1 -- Camera?
 
+November 3 -- STEM Night 
+
 November 8 -- TBD
 
 November 15 -- TBD
 
 November 22 -- TBD
 
+November 23 -- Operation Backyard
+
 December 6 -- TBD
 
 December 13 -- TBD
-
-Operation Backyard - ???
-
-STEM Night - November 3rd 
 
 
 # 2020

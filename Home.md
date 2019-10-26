@@ -13,7 +13,7 @@
  * [['main']]
  * [[Classes]]
  * [[Control structures]]
- * [[Arduino Intro]] .. [[more on Arduino|https://github.com/team2393/Arduino]]
+ * [[Arduino Intro]] .. [[more on Arduino|https://github.com/team2393/Arduino]] .. [[ArduinoVsRoboRIO]]
  * [[RGB LEDs]]
  * [[Basic Electronics]]
  * [[Data types]]

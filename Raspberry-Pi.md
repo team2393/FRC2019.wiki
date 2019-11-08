@@ -5,10 +5,10 @@ The Raspberry Pi is just a little larger than an Arduino, and also comparably ch
 but runs a Linux operating system, can connect to HDMI displays, keyboard, mouse,
 WiFi. Similar to the Arduino and RoboRIO it also offers some I/O pins for connecting
 LEDs etc.
+It can be used for all sorts of hobby projects, for example
+[DIY Bluetooth Speakers](https://www.balena.io/blog/turn-your-old-speakers-or-hi-fi-into-bluetooth-receivers-using-only-a-raspberry-pi)
 
-FRC WPIlib supports using the Pi as a video coprocessor, see
-https://wpilib.screenstepslive.com/s/currentCS/m/85074 for loading the FRCVision
-software onto the Pi.
+FRC WPIlib supports [Using a Raspberry PI as a video coprocessor](https://wpilib.screenstepslive.com/s/currentCS/m/85074).
 
 
 Standalone Setup
@@ -19,5 +19,5 @@ you may not be able to reach the Pi via http://frcvision.local
 because there is no name server (DNS).
 
 Connect the Pi to HDMI and keyboard.
-Log in (pi, raspberry) and type `/sbin/ifconfig` to see what IP address the Pi is using.
+Log in (pi, raspberry) and invoke `/sbin/ifconfig` to see what IP address the Pi is using.
 Then, on the laptop, connect to that address via a web browser, e.g. http://169.254.68.53/

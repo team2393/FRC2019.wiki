@@ -39,3 +39,58 @@ Key steps on the FRCVision web page of the Pi:
  * Select "Readable" mode before shutdown
  
 Preferably, shut down via ssh console `sudo shutdown now`.
+
+
+
+
+
+Example Programs
+----------------
+
+On the Pi, there are example programs in `/home/pi/zips`.
+Can be viewed there via `unzip`, then `vi` or `nano`,
+but more comfortably fetched to the laptop in git bash:
+```
+cd git
+scp pi@169.254.68.53:~/zips/java-multiCameraServer.zip .
+unzip java-multiCameraServer.zip
+```
+
+Now use `File`, `Open Folder` in VS Code to view and edit the source code.
+For example, at the very end of Main.java, add a printout:
+```
+for (;;)
+{
+  System.out.println("Running my camera server");
+  try
+  {
+    Thread.sleep(10000);
+  }
+  catch (InterruptedException ex)
+  {
+    return;
+  }
+}
+```
+
+At this time, there is no convenient "Deploy" command in VS Code
+that would compile the code for the Pi and upload it.
+
+Instead, this is a two-step process:
+
+1) Compile the code on the laptop in a `cmd` command window:
+   ```
+   \Users\Team2393\git\java-multiCameraServer>\Users\Public\frc2019\frccode\frcvars2019.bat
+   cd git
+   cd java-multiCameraServer
+   gradlew.bat clean
+   gradlew.bat build
+   ```
+   Result is a file `build/libs/java-multiCameraServer-all.jar".
+
+2) Upload via Pi's FRCVision web page:
+   * "Application" tab, select the "Uploaded Java jar"
+   * Use the "Browse..." button that just appeared and select the
+     `java-multiCameraServer-all.jar` file.
+   * Click "Upload and Save"
+   * Check the "Vision Status" tab for console output.

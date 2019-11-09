@@ -1,10 +1,11 @@
 Raspberry Pi
 ============
 
-The Raspberry Pi is just a little larger than an Arduino, and also comparably cheap,
-but runs a Linux operating system, can connect to HDMI displays, keyboard, mouse,
-WiFi. Similar to the Arduino and RoboRIO it also offers some I/O pins for connecting
-LEDs etc.
+The Raspberry Pi is just a little larger than an Arduino, and also comparably affordable,
+but runs a fully functional operating system (Linux), can connect to HDMI displays, keyboard, mouse,
+WiFi.
+Similar to the Arduino and RoboRIO it also offers some I/O pins for connecting LEDs etc.
+
 It can be used for all sorts of hobby projects, for example
 [DIY Bluetooth Speakers](https://www.balena.io/blog/turn-your-old-speakers-or-hi-fi-into-bluetooth-receivers-using-only-a-raspberry-pi)
 
@@ -21,3 +22,6 @@ because there is no name server (DNS).
 Connect the Pi to HDMI and keyboard.
 Log in (pi, raspberry) and invoke `/sbin/ifconfig` to see what IP address the Pi is using.
 Then, on the laptop, connect to that address via a web browser, e.g. http://169.254.68.53/
+
+You can also reach its console via `ssh pi@169.254.68.53` from the git-bash.
+On the console, run `usb-devices` to check for connected cameras.

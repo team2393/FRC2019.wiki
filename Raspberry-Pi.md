@@ -42,10 +42,10 @@ Key steps on the FRCVision web page of the Pi:
 Viewing the Camera image
 ------------------------
 
-On http://frcvision.local (or using the IP address if the name doesn't work,
-example http://169.254.68.53), "Vision Settings", "Camera", "Open Stream"
-opens a page http://frcvision.local:1181 (or http://169.254.68.53:1181)
-with camera controls.
+On http://frcvision.local
+(or using the IP address if the name doesn't work, example http://169.254.68.53),
+"Vision Settings", "Camera", "Open Stream"
+opens a page http://frcvision.local:1181 (or http://169.254.68.53:1181) with camera controls.
 To see just the image, right-click on the image and select "View Image",
 which will lead to a URL like
 http://frcvision.local:1181/stream.mjpg (or http://169.254.68.53:1181/stream.mjpg).
@@ -54,11 +54,11 @@ When we later add software to publish a processed image,
 or there are multiple cameras, you can reach these by incrementing the port number:
 
 Source     | Controls                    | Just Video
------------+-----------------------------+----------------------------------------
+-----------|-----------------------------|----------------------------------------
 1st Camera | http://frcvision.local:1181 | http://frcvision.local:1181/stream.mjpg
 2nd        | http://frcvision.local:1182 | http://frcvision.local:1182/stream.mjpg
 3rd        | http://frcvision.local:1183 | http://frcvision.local:1183/stream.mjpg
-           | ... and so on ...           |
+   ...     | ... and so on ...           | ...
 
 
 

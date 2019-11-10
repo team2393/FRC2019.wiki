@@ -8,19 +8,19 @@ October 18 -- CANCELLED
 
 October 25 --  [[Arduino Super Fun Introduction|Arduino Intro]] .. [[more on Arduino|https://github.com/team2393/Arduino]]
 
-November 1 -- Camera?
+November 1 -- CANCELLED
 
 November 3 -- STEM Night 
 
-November 8 -- TBD
+November 8 -- Raspberry Pi Camera
 
-November 15 -- TBD
+November 15 -- Raspberry Pi Camera
 
 November 22 -- TBD
 
 November 23 -- Operation Backyard
 
-December 6 -- TBD
+December 6 -- Falcon Motor?
 
 December 13 -- TBD
 

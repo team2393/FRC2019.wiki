@@ -109,20 +109,38 @@ that would compile the code for the Pi and upload it.
 
 Instead, this is a two-step process:
 
-1) Compile the code on the laptop in a `cmd` command window:
+1) Compile the code on the laptop.
+   Open a `cmd` command window.
+   
+   Run this once to get the FRC setup for Java:
    ```
-   \Users\Team2393\git\java-multiCameraServer>\Users\Public\frc2019\frccode\frcvars2019.bat
+   \Users\Public\frc2019\frccode\frcvars2019.bat
+   ```
+
+   Go to the folder that holds the code we want to build:
+   ```
    cd git
    cd java-multiCameraServer
-   gradlew.bat clean
+   ```
+
+   Completely rebuild the software:
+   ```
+   gradlew.bat clean build
+   ```
+
+   From now on, when you changed the software and want to rebuild:
+   ```
    gradlew.bat build
    ```
    Result is a file `build/libs/java-multiCameraServer-all.jar".
 
-2) Upload via Pi's FRCVision web page:
-   * "Application" tab, select the "Uploaded Java jar"
+2) Upload via Pi's FRCVision web page.
+
+   "Application" tab, select the "Uploaded Java jar"
    * Use the "Browse..." button that just appeared and select the
-     `java-multiCameraServer-all.jar` file.
+     `build/libs/...-all.jar` file.
    * Click "Upload and Save"
    * Check the "Vision Status" tab for console output.
 
+  If "Upload and Save" is disabled, check that the Pi is "Writable".
+  When done, consider making it "Read-Only".

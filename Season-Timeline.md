@@ -14,7 +14,7 @@ November 3 -- STEM Night
 
 November 8 -- Raspberry Pi Camera
 
-November 15 -- Raspberry Pi Camera
+November 15 -- Raspberry Pi Camera, Network Tables
 
 November 22 -- TBD
 

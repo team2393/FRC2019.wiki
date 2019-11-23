@@ -4,11 +4,7 @@ Software Meetups - Most Fridays after school
 
 Roborodeo - September 14+15
 
-October 18 -- CANCELLED
-
 October 25 --  [[Arduino Super Fun Introduction|Arduino Intro]] .. [[more on Arduino|https://github.com/team2393/Arduino]]
-
-November 1 -- CANCELLED
 
 November 3 -- STEM Night 
 
@@ -16,9 +12,11 @@ November 8 -- Raspberry Pi Camera
 
 November 15 -- Raspberry Pi Camera, Network Tables
 
-November 22 -- TBD
+November 22 -- Hookup RIO + Pi + Radio + Laptop
 
 November 23 -- Operation Backyard
+
+November 26 -- Pi detects blob in image, RIO points camera via servo
 
 December 6 -- Falcon Motor?
 

@@ -18,9 +18,9 @@ November 23 -- Operation Backyard
 
 November 26 -- Pi detects blob in image, RIO points camera via servo
 
-December 6 -- Falcon Motor?
+December 6 -- Image: Network table 'flush'. New WPILib. Lambdas.
 
-December 13 -- TBD
+December 13 -- Falcon Motor?
 
 
 # 2020

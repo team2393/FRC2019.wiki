@@ -27,7 +27,7 @@ December 13 -- Falcon Motor?
 
 2020 Kickoff - January 4, 10:00, see https://www.firstinspires.org/node/15496. We'll likely watch this at UT, where we also pick up game pieces etc.
 
-March 4-9: Little Rock, AK
+March 4-7: Little Rock, AK https://www.thebluealliance.com/event/2020arli
 
-March 26-29: Knoxville, TN
+March 26-28: Knoxville, TN https://www.visitknoxville.com/event/2020-us-first-robotics-regional-championship/11758/
 

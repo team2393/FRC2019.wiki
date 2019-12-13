@@ -34,7 +34,7 @@ News:
 
 Potential tasks:
  - [ ] Install new WPILib, VSCode, Drive Station etc.
- - [ ] Falcon motor/controller/encoder
+ - [ ] Falcon motor/controller/encoder: Works with Phoenix "WPI_TalonSRX"? Encoder useless with 2-speed drivetrain, or run auto in low gear? Use on 'shooter' to get known speed?
  - [ ] Learn to use new Command framework
  - [ ] Learn to use new PIDController, PIDCommand, ProfiledPIDController (limits velocity and acceleration)
  - [ ] New Robot Characterization to tune PID

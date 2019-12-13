@@ -29,7 +29,7 @@ December 13 -- Plan for 2020
 
 News:
  * [Autonomous](https://github.com/wpilibsuite/allwpilib/issues/2041)
- * [WPILib](https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/new-for-2020.html)
+ * [WPILib](https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/new-for-2020.html), [Known Issues](https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/known-issues.html)
  * [New Design](https://imgs.xkcd.com/comics/circuit_diagram.png)
 
 Potential tasks:

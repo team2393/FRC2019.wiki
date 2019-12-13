@@ -20,12 +20,29 @@ November 26 -- Pi detects blob in image, RIO points camera via servo
 
 December 6 -- Image: Network table 'flush'. New WPILib. Lambdas.
 
-December 13 -- Falcon Motor?
+December 13 -- Plan for 2020
 
 
 # 2020
 
 2020 Kickoff - January 4, 10:00, see https://www.firstinspires.org/node/15496. We'll likely watch this at UT, where we also pick up game pieces etc.
+
+News:
+ * [Autonomous](https://github.com/wpilibsuite/allwpilib/issues/2041)
+ * [WPILib](https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/new-for-2020.html)
+ * [New Design](https://imgs.xkcd.com/comics/circuit_diagram.png)
+
+Potential tasks:
+ - [ ] Install new WPILib, VSCode, Drive Station etc.
+ - [ ] Falcon motor/controller/encoder
+ - [ ] Learn to use new Command framework
+ - [ ] Learn to use new PIDController, PIDCommand, ProfiledPIDController (limits velocity and acceleration)
+ - [ ] New Robot Characterization to tune PID
+ - [ ] New Path Following classes
+ - [ ] Try latest Pi image on Pi 4
+ - [ ] Add 'green' lights to camera
+ - [ ] Target location algorithm, find good mounting location for camera
+ - [ ] Build new drive control board to hold Laptop, ethernet, buttons, ...
 
 March 4-7: Little Rock, AK https://www.thebluealliance.com/event/2020arli
 

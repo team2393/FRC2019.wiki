@@ -38,6 +38,7 @@
  * Vision processing
 
 ## Solidworks track:
+ * [Solidworks Robotics Tutorials](https://www.solidworks.com/sw/education/robotic-design-resources-students.htm)
  * [[Solidworks Setup]]
  * Sketch, Feature, Part, Assembly
  * Simplified LEGO blocks

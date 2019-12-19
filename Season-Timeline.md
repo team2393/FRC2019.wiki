@@ -42,6 +42,7 @@ Potential tasks:
  - [ ] New Robot Characterization to tune PID
  - [ ] New Path Following classes
  - [ ] Try latest Pi image on Pi 4
+ - [ ] [Power the Pi](https://www.chiefdelphi.com/t/how-to-power-a-pi/368314/3)
  - [ ] Add 'green' lights to camera
  - [ ] Target location algorithm, find good mounting location for camera
  - [ ] Build new drive control board to hold Laptop, ethernet, buttons, ...

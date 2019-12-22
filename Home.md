@@ -29,6 +29,8 @@
  * Gyro
  * Encoders
  * PID
+   [Video 1](https://www.youtube.com/watch?v=jIKBWO7ps0w)
+   [Video 2](https://www.youtube.com/watch?v=Z24fSBVJeGs)
  * Command framework
  * Pneumatics
  * Basic autonomous moves

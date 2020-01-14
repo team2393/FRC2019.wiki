@@ -22,6 +22,10 @@ Potential tasks:
  - [x] Target location algorithm
  - [ ] Find good mounting location for camera
  - [ ] Build new drive control board to hold Laptop, ethernet, buttons, ...
+ - [ ] Code different autonomouses
+ - [x] Have LED light up to show direction to go
+ - [ ] Code climbing mechanism commponents
+ - [ ] Use color sensor for rotation and color control
 
 Build Season Meetings: Weekdays 4-8, Saturday 8:30-4:30
 

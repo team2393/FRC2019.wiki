@@ -17,7 +17,7 @@ Potential tasks:
  - [x] Teleop drive w/ manual or automated shifting
  - [ ] Teleop drive w/ heading hold
  - [ ] New Robot Characterization to tune PID
- - [ ] New Path Following classes
+ - [ ] New Path Following classes, https://pietroglyph.github.io/trajectory-presentation/#/
  - [ ] Try latest Pi image on Pi 4
  - [x] [Power the Pi](https://www.chiefdelphi.com/t/how-to-power-a-pi/368314/3)
  - [x] Add 'green' lights to camera

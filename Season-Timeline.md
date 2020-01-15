@@ -14,6 +14,8 @@ Potential tasks:
  - [x] Falcon motor/controller/encoder
  - [x] Learn to use new Command framework
  - [x] Learn to use new PIDController, PIDCommand, ProfiledPIDController (limits velocity and acceleration)
+ - [x] Teleop drive w/ manual or automated shifting
+ - [ ] Teleop drive w/ heading hold
  - [ ] New Robot Characterization to tune PID
  - [ ] New Path Following classes
  - [ ] Try latest Pi image on Pi 4
@@ -22,10 +24,12 @@ Potential tasks:
  - [x] Target location algorithm
  - [ ] Find good mounting location for camera
  - [ ] Build new drive control board to hold Laptop, ethernet, buttons, ...
- - [ ] Code different autonomouses
  - [x] Have LED light up to show direction to go
+ - [ ] Support intake, ball holding queue or hopper, transfer to ejector, eject
  - [ ] Code climbing mechanism commponents
  - [ ] Use color sensor for rotation and color control
+ - [ ] Develop easy to edit file format for describing auto moves: Move, rotate, .. but also pick up, eject
+ - [ ] Configure different autonomouses
 
 Build Season Meetings: Weekdays 4-8, Saturday 8:30-4:30
 

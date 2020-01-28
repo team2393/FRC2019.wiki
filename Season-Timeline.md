@@ -15,9 +15,9 @@ Potential tasks:
  - [x] Learn to use new Command framework
  - [x] Learn to use new PIDController, PIDCommand, ProfiledPIDController (limits velocity and acceleration)
  - [x] Teleop drive w/ manual or automated shifting
- - [ ] Teleop drive w/ heading hold
- - [ ] New Robot Characterization to tune PID
- - [ ] New Path Following classes, https://pietroglyph.github.io/trajectory-presentation/#/
+ - [x] Teleop drive w/ heading hold
+ - [x] New Robot Characterization to tune PID
+ - [x] New Path Following classes, https://pietroglyph.github.io/trajectory-presentation/#/
  - [ ] Try latest Pi image on Pi 4
  - [x] [Power the Pi](https://www.chiefdelphi.com/t/how-to-power-a-pi/368314/3)
  - [x] Add 'green' lights to camera
@@ -26,7 +26,7 @@ Potential tasks:
  - [ ] Build new drive control board to hold Laptop, ethernet, buttons, ...
  - [x] Have LED light up to show direction to go
  - [ ] Support intake, ball holding queue or hopper, transfer to ejector, eject
- - [ ] Code climbing mechanism commponents
+ - [ ] Code climbing mechanism components
  - [ ] Use color sensor for rotation and color control
  - [ ] Develop easy to edit file format for describing auto moves: Move, rotate, .. but also pick up, eject
  - [ ] Configure different autonomouses

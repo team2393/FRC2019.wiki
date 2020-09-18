@@ -1,3 +1,9 @@
+# 2021
+
+News:
+ * https://www.firstinspires.org/community/inspire/2020-2021-season-extended
+
+
 # 2020
 
 2020 Kickoff - January 4, 10:00
@@ -13,5 +19,4 @@ Build Season Meetings: Weekdays 4-8, Saturday 8:30-4:30
 
 March 4-7: Little Rock, AK https://www.thebluealliance.com/event/2020arli
 
-March 26-28: Knoxville, TN https://www.visitknoxville.com/event/2020-us-first-robotics-regional-championship/11758/
 

@@ -1,6 +1,6 @@
 The Java 'shell' allows testing simple one-line Java expressions without writing an actual program.
 
- * Open File Explorer and navigate to the folder `C:\Users\Public\frc2019\jdk\bin`
+ * Open File Explorer and navigate to the folder `C:\Users\Public\wpilib\2021\jdk\bin` (in earlier years it was `C:\Users\Public\frc2019\jdk\bin`)
  * Start the `jshell.exe`
 
 Things to try:
@@ -34,3 +34,12 @@ At the end of each line, remember to type ENTER:
  * `"Hello, " + name + ", nice to meet you!"`
 
 ==> Variables can store values.
+
+When you define a variable, you need to specify its type.
+
+Do you count whole people?
+Do you count whole apples, or is there such a thing as half an apple? How many apples will there be per person?
+
+ * int people = 2
+ * double apples = 5
+ * apples / people

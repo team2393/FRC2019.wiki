@@ -35,9 +35,13 @@ At the end of each line, remember to type ENTER:
 
 ==> Variables can store values.
 
-When you define a variable, you need to specify its type.
+When you define a variable, you need to specify its type:
+`int` for whole numbers,
+`double` for floating point numbers,
+`String` for text
+(more details will follow in https://github.com/team2393/FRC/blob/master/src/main/java/first/Types.java).
 
-Do you count whole people?
+When you count people, you tend to count whole people.
 Do you count whole apples, or is there such a thing as half an apple? How many apples will there be per person?
 
  * int people = 2

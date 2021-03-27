@@ -14,16 +14,17 @@ The other voltage is 5V. The digital outputs of an Arduino, the PMW signals from
 many of the "control" signals are 5V.
 
 **Current** is comparable to water flow. Measured in Ampere, it tells us how many electrons per second flow through a wire.
-Common values are around 10 Ampere for the main robot motors, 1 Amp for a smaller lift motor, 0.020 A = 20mA for an LED, 5mA for some control signal.
+Common values are around 10 Ampere for the robot's drive train motors, 1 Amp for a smaller lift motor,
+0.020 A = 20mA for an LED, 5mA for some control signal.
 
 **Resistance** is comparable to a restriction in a water pipe. Measured in Ohm &#8486;, it determines how many Ampere will flow for a given Voltage. Values can range from a few Ohm &#8486; to kilo k&#8486; or Megaohm M&#8486;.
 
 Ohm's law tells us how they relate:
 ```
-# Voltage needed to get some desired current for a given resistence
+# Voltage needed to 'push' desired current through a given resistance
 Voltage = Current * Resistance  
 
-# Current that will result when you have some voltage and resistance
+# Current that will result when you apply some voltage to a resistance
 Current = Voltage / Resistance 
 
 # Resistance you need, given a voltage, to get desired current
@@ -35,7 +36,8 @@ Note how they are related: The same voltage can generate a small or large curren
 _Safety moment_: The resistivity of your body is such that voltages below 50V are generally considered safe. Higher voltages can drive a current through your body that causes muscles to react, and if that muscle is your heart, you have a problem.
 
 But even 12V batteries like the ones used in a robot can cause trouble.
-If a metal wrench happened to fall onto the battery such that is shortens the battery terminals, the 12V of the battery drive a very high current through the wrench which has nearly zero resistance. The wrench will very hot, glowing red hot, causing severe burns if you touched it.
+A metal wrench is a very good conductor, meaning it  has nearly zero resistance.
+If a metal wrench happens to fall onto the battery such that is shortens the battery terminals, the 12V of the battery drive a very high current through that wrench. The wrench will get very hot, glowing red hot, causing severe burns if you touched it.
 
 ## LEDs
 

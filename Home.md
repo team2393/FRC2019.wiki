@@ -14,7 +14,6 @@
  * [[Classes]]
  * [[Control structures]]
  * [[Arduino Intro]] .. [[more on Arduino|https://github.com/team2393/Arduino]] .. [[ArduinoVsRoboRIO]]
- * [[Raspberry Pi]]
  * [[RGB LEDs]]
  * [[Basic Electronics]]
  * [[Data types]]
@@ -22,8 +21,8 @@
  * RoboRIO, Driver Station
  * [[Network Tables]]
  * Servos
- * Sensors
  * Joystick, buttons
+ * Sensors
  * GIT
  * Motors
  * Gyro
@@ -35,8 +34,10 @@
  * Pneumatics
  * Basic autonomous moves
  * Line follower
- * Pathfinder?
+ * Odometry
+ * Trajectory
  * Camera
+ * [[Raspberry Pi]]
  * Vision processing
 
 ## Solidworks track:
